@@ -48,10 +48,15 @@ func _ready() -> void:
 	_configurer_labels()
 
 	_http_request = HTTPRequest.new()
+	# Le fetch du navigateur décompresse déjà les réponses gzip et en conserve
+	# l'en-tête Content-Encoding : laisser Godot décompresser à nouveau échoue
+	# (RESULT_BODY_DECOMPRESS_FAILED) quand l'API est sur la même origine.
+	_http_request.accept_gzip = false
 	_http_request.request_completed.connect(_on_request_completed)
 	add_child(_http_request)
 
 	_http_erreur = HTTPRequest.new()
+	_http_erreur.accept_gzip = false
 	add_child(_http_erreur)
 
 	if _est_web():
