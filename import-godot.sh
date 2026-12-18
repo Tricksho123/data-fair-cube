@@ -23,6 +23,10 @@ mkdir -p src
 
 # En dev, df-dev-server ne proxifie que index.html : les assets de l'app sont
 # servis par http-server sur http://localhost:3000 (build.sh réécrit cette URL).
+# La balise base garantit que les URLs relatives chargées par Godot (index.wasm,
+# index.pck...) pointent vers ces assets même si la page est ouverte sous /app
+# sans slash final (iframe du serveur de dev, proxy data-fair...).
+sed -i 's#<head>#<head>\n\t\t<base href="http://localhost:3000/">#' src/index.html
 sed -i 's#<script src="index.js">#<script src="http://localhost:3000/index.js">#g' src/index.html
 sed -i 's#src="index.png"#src="http://localhost:3000/index.png"#g' src/index.html
 sed -i 's#href="favicon.svg"#href="http://localhost:3000/favicon.svg"#g' src/index.html
