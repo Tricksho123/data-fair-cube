@@ -1,0 +1,30 @@
+{
+  "name": "data-fair-cube",
+  "version": "0.1.0",
+  "description": "Application data-fair (Godot Web) : visualisation 3D des records du monde du Rubik's Cube.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "concurrently -k -n app,dev-server -c blue,green \"npm:dev-app\" \"npm:dev-server\"",
+    "dev-app": "http-server src --port=3000 --cors --silent",
+    "dev-server": "df-dev-server",
+    "import-godot": "./import-godot.sh",
+    "build": "./build.sh",
+    "prepublishOnly": "./build.sh"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "data-fair",
+    "application",
+    "godot",
+    "rubiks-cube"
+  ],
+  "author": "Tricksho123",
+  "license": "MIT",
+  "devDependencies": {
+    "@data-fair/dev-server": "^2.5.0",
+    "concurrently": "^9.0.0",
+    "http-server": "^14.1.1"
+  }
+}

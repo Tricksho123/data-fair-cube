@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "required": [
+    "datasets"
+  ],
+  "properties": {
+    "datasets": {
+      "type": "array",
+      "items": [
+        {
+          "title": "Jeu de données",
+          "description": "Chaque ligne du jeu de données correspond à un cubeur et à son record.",
+          "type": "object",
+          "layout": {
+            "getItems": {
+              "url": "api/v1/datasets?status=finalized&q={q}&${context.datasetFilter}&size=100",
+              "itemKey": "data.href",
+              "itemTitle": "data.title",
+              "itemsResults": "data.results"
+            }
+          },
+          "properties": {
+            "href": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "tailleMax": {
+      "type": "integer",
+      "title": "Nombre maximum de lignes",
+      "description": "Nombre maximum de lignes chargées depuis le jeu de données (entre 1 et 10000).",
+      "default": 10000,
+      "minimum": 1,
+      "maximum": 10000
+    }
+  }
+}
