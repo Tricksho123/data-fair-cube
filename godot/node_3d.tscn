@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://b52nsn4p36y8p"]
+
+[ext_resource type="Script" uid="uid://cijdn3yxafo8w" path="res://node_3d.gd" id="1_a202f"]
+[ext_resource type="PackedScene" uid="uid://by06l53p6esyy" path="res://rubiks_cube_colored_27_pieces.glb" id="2_noarx"]
+[ext_resource type="Script" uid="uid://r865nywf8616" path="res://rubiks_cube_colored_27_pieces.gd" id="3_a0tk4"]
+
+[node name="Node3D" type="Node3D" unique_id=1701011097]
+script = ExtResource("1_a202f")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=183957671]
+transform = Transform3D(1.005, 0, 0, 0, 1.81, 0, 0, 0, 1.005, -0.052660257, 0.358668, 2.3197756)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=2020969668]
+transform = Transform3D(6.849, 0, 0, 0, 3.359, 0, 0, 0, 3.359, 0, -1.4789813, 0)
+
+[node name="Labels" type="Node3D" parent="." unique_id=359028720]
+
+[node name="LabelPrenom" type="Label3D" parent="Labels" unique_id=362755222]
+transform = Transform3D(1.0050113, 0, 0, 0, 1.0050085, -0.002393126, 0, 0.002393126, 1.0050085, -0.9352482, 0.97849256, -1.9703299)
+
+[node name="LabelNom" type="Label3D" parent="Labels" unique_id=797111883]
+transform = Transform3D(1.0020103, 0, 0, 0, 1.0018421, 0.018367123, 0, -0.018367123, 1.0018421, -0.027127206, 0.9777562, -1.9611379)
+
+[node name="LabelNationalite" type="Label3D" parent="Labels" unique_id=1605432188]
+transform = Transform3D(1.0022484, 0, 0, 0, 1.0022455, -0.0023865472, 0, 0.0023865472, 1.0022455, 0.9131952, 0.9778064, -1.9622334)
+
+[node name="LabelTemps" type="Label3D" parent="Labels" unique_id=1769964797]
+transform = Transform3D(1.0036775, 0, 0, 0, 1.0036746, -0.0023899502, 0, 0.0023899502, 1.0036746, 0.005502996, 0.048203457, -1.9639707)
+
+[node name="LabelDate" type="Label3D" parent="Labels" unique_id=504220956]
+transform = Transform3D(1.0020103, 0, 0, 0, 1.0020074, -0.00238598, 0, 0.00238598, 1.0020074, -0.014027512, -0.9135516, -1.9664991)
+
+[node name="LabelMilieuGauche" type="Label3D" parent="Labels"]
+transform = Transform3D(1.0020103, 0, 0, 0, 1.0020074, -0.00238598, 0, 0.00238598, 1.0020074, -0.923, 0.048, -1.964)
+
+[node name="LabelMilieuDroite" type="Label3D" parent="Labels"]
+transform = Transform3D(1.0020103, 0, 0, 0, 1.0020074, -0.00238598, 0, 0.00238598, 1.0020074, 0.923, 0.048, -1.964)
+
+[node name="LabelBasGauche" type="Label3D" parent="Labels"]
+transform = Transform3D(1.0020103, 0, 0, 0, 1.0020074, -0.00238598, 0, 0.00238598, 1.0020074, -0.923, -0.913, -1.966)
+
+[node name="LabelBasDroite" type="Label3D" parent="Labels"]
+transform = Transform3D(1.0020103, 0, 0, 0, 1.0020074, -0.00238598, 0, 0.00238598, 1.0020074, 0.923, -0.913, -1.966)
+
+[node name="Cube" type="Node3D" parent="." unique_id=49056613]
+
+[node name="rubiks_cube_colored_27_pieces" parent="Cube" unique_id=1419374904 instance=ExtResource("2_noarx")]
+transform = Transform3D(0.047635384, 0, 0, 0, -0.00011343113, -0.047635246, 0, 0.047635246, -0.00011343113, -0.007834911, 0.010330439, -3.363116)
+script = ExtResource("3_a0tk4")

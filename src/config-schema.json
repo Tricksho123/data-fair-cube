@@ -40,6 +40,95 @@
       "default": 10000,
       "minimum": 1,
       "maximum": 10000
+    },
+    "colonnes": {
+      "type": "object",
+      "title": "Correspondance des colonnes",
+      "description": "Associez chaque information nommée (prénom, nom, nationalité, temps, date) à une colonne du jeu de données. Ces informations peuvent ensuite être placées sur les facettes ci-dessous.",
+      "properties": {
+        "prenom": {
+          "type": "string",
+          "title": "Prénom",
+          "description": "Colonne contenant le prénom, ou le nom complet si les colonnes Prénom et Nom sont identiques (le nom complet est alors découpé sur le premier espace).",
+          "default": "cubeur"
+        },
+        "nom": {
+          "type": "string",
+          "title": "Nom",
+          "description": "Colonne contenant le nom. Si elle est identique à la colonne Prénom, le nom complet est découpé entre prénom et nom.",
+          "default": "cubeur"
+        },
+        "nationalite": {
+          "type": "string",
+          "title": "Nationalité",
+          "description": "Colonne contenant la nationalité ou le pays.",
+          "default": "pays"
+        },
+        "temps": {
+          "type": "string",
+          "title": "Temps",
+          "description": "Colonne contenant le temps du record.",
+          "default": "temps"
+        },
+        "date": {
+          "type": "string",
+          "title": "Date / période",
+          "description": "Colonne contenant la date ou la période du record.",
+          "default": "periode"
+        }
+      }
+    },
+    "facettes": {
+      "type": "object",
+      "title": "Facettes du cube (face avant)",
+      "description": "Choisissez ce qui est affiché sur chacune des 9 facettes de la face avant (de gauche à droite, de haut en bas). Chaque facette accepte le nom d'une colonne du jeu de données ou une information nommée définie ci-dessus (prenom, nom, nationalite, temps, date). Laissez vide pour masquer une facette.",
+      "properties": {
+        "haut_gauche": {
+          "type": "string",
+          "title": "Haut gauche",
+          "default": "prenom"
+        },
+        "haut_centre": {
+          "type": "string",
+          "title": "Haut centre",
+          "default": "nom"
+        },
+        "haut_droite": {
+          "type": "string",
+          "title": "Haut droite",
+          "default": "nationalite"
+        },
+        "milieu_gauche": {
+          "type": "string",
+          "title": "Milieu gauche",
+          "default": ""
+        },
+        "milieu_centre": {
+          "type": "string",
+          "title": "Milieu centre",
+          "default": "temps"
+        },
+        "milieu_droite": {
+          "type": "string",
+          "title": "Milieu droite",
+          "default": ""
+        },
+        "bas_gauche": {
+          "type": "string",
+          "title": "Bas gauche",
+          "default": ""
+        },
+        "bas_centre": {
+          "type": "string",
+          "title": "Bas centre",
+          "default": "date"
+        },
+        "bas_droite": {
+          "type": "string",
+          "title": "Bas droite",
+          "default": ""
+        }
+      }
     }
   }
 }

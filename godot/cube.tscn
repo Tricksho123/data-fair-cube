@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ca13a6116key5"]
+
+[ext_resource type="PackedScene" uid="uid://da3nlot160726" path="res://rubiks_cube_tranche_bas.glb" id="1_wd2d1"]
+[ext_resource type="PackedScene" uid="uid://m8j5in8a3seq" path="res://rubiks_cube_tranche_milieu.glb" id="2_ftslj"]
+
+[node name="Node3D" type="Node3D" unique_id=1517290590]
+
+[node name="rubiks_cube_tranche_bas" parent="." unique_id=796371630 instance=ExtResource("1_wd2d1")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -5.7163653, 34.4261, -14.285942)
+
+[node name="rubiks_cube_tranche_milieu" parent="." unique_id=1196386189 instance=ExtResource("2_ftslj")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -5.718, 34.351, -14.272)

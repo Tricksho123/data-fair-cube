@@ -2,9 +2,9 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-# Réexporte le projet Godot (../rubik's-cubation) vers src/.
+# Réexporte le projet Godot (versionné dans godot/) vers src/.
 # Le preset d'export "Web" du projet Godot doit exister (export_presets.cfg).
-DEFAULT_GODOT_PROJECT="../rubik's-cubation"
+DEFAULT_GODOT_PROJECT="./godot"
 GODOT_PROJECT="${GODOT_PROJECT:-$DEFAULT_GODOT_PROJECT}"
 
 if [[ -z "${GODOT_BIN:-}" ]]; then
